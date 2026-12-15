@@ -10,17 +10,6 @@ css/style.css    All styling and responsive layout
 js/script.js     jQuery navigation and small interactions
 vercel.json      Vercel static-site configuration
 
-CUSTOMIZE BEFORE PUBLISHING
----------------------------
-1. Replace "Alex Morgan" with your name in all three HTML files.
-2. Replace alex@example.com and +91 00000 00000 with your contact details.
-3. Update education, dates, skills, projects, links and personal details.
-4. On the home page, replace the AM photo placeholder with your photo if desired.
-   Example:
-   <img src="images/profile.jpg" alt="Your Name" class="profile-photo">
-   Then add suitable CSS for .profile-photo.
-5. Remove any experience/project examples that do not apply to you.
-6. Check every link and spelling before deployment.
 
 RUN LOCALLY
 -----------
