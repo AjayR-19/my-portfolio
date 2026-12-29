@@ -4,135 +4,314 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bio-Data - Ajay R</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Bio-data | Ajay R</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>My Bio-Data</h1>
-        <p>Personal and Educational Details</p>
-    </header>
+<header class="header">
+    <div class="nav-container">
+        <a href="index.html" class="logo">AJAY<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="resume.html">Resume</a>
-        <a href="biodata.html">Bio-Data</a>
-    </nav>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a class="active" href="biodata.html">Bio-data</a>
+        </nav>
+    </div>
+</header>
 
-    <div class="container">
+<main class="container document">
 
+    <div class="page-heading">
+        <div>
+            <p class="eyebrow">PERSONAL PROFILE & BACKGROUND</p>
+            <h1>My <span>Bio-data.</span></h1>
+            <p class="muted">
+                Personal information, educational background
+                and interests.
+            </p>
+        </div>
+
+        <button class="btn btn-dark" onclick="window.print()">
+            Print / Save PDF ↗
+        </button>
+    </div>
+
+    <section class="doc-section">
+        <p class="eyebrow">01 / PERSONAL PROFILE</p>
         <h2>Personal Details</h2>
 
-        <p><b>Name:</b> Ajay R</p>
-        <p><b>Date of Birth:</b> [Existing DOB]</p>
-        <p><b>Gender:</b> [Existing information]</p>
-        <p><b>Nationality:</b> [Existing information]</p>
-        <p><b>Father's Name:</b> [Existing information]</p>
-        <p><b>Mother's Name:</b> [Existing information]</p>
-        <p><b>Address:</b> [Existing address]</p>
-        <p><b>Phone:</b> [Existing phone number]</p>
-        <p><b>Email:</b> [Existing email]</p>
-        <p><b>Languages Known:</b> [Existing languages]</p>
+        <div class="table-wrapper">
+            <table class="biodata-table">
+                <tbody>
+                    <tr>
+                        <th>Full Name</th>
+                        <td>Ajay R</td>
+                        <th>Nationality</th>
+                        <td>Indian</td>
+                    </tr>
 
-        <h2>About Me</h2>
+                    <tr>
+                        <th>Date of Birth</th>
+                        <td>19 May 2006</td>
+                        <th>Location</th>
+                        <td>Karnataka, India</td>
+                    </tr>
+
+                    <tr>
+                        <th>Occupation</th>
+                        <td>Student</td>
+                        <th>Course</th>
+                        <td>Bachelor of Engineering</td>
+                    </tr>
+
+                    <tr>
+                        <th>Specialization</th>
+                        <td>Computer Science Engineering</td>
+                        <th>Current Year</th>
+                        <td>3rd Year</td>
+                    </tr>
+
+                    <tr>
+                        <th>College</th>
+                        <td colspan="3">
+                            Bangalore Institute of Technology,
+                            Bengaluru
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>Email</th>
+                        <td colspan="3">
+                            <a href="mailto:ajay19ramesh@gmail.com">
+                                ajay19ramesh@gmail.com
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>Mobile</th>
+                        <td colspan="3">
+                            <a href="tel:+917204646746">
+                                +91 72046 46746
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>GitHub</th>
+                        <td colspan="3">
+                            <a href="https://github.com/AjayR-19"
+                               target="_blank" rel="noopener">
+                                github.com/AjayR-19 ↗
+                            </a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="doc-section">
+        <p class="eyebrow">02 / ABOUT ME</p>
+        <h2>Personal Introduction</h2>
 
         <p>
-            My name is Ajay R. I am interested in computers
-            and technology. I like learning new things and
-            improving my knowledge. I believe that education
-            and practical experience help us develop our skills.
+            My name is Ajay R. I am a third-year Bachelor of
+            Engineering student specializing in Computer Science
+            Engineering at Bangalore Institute of Technology,
+            Bengaluru.
         </p>
 
+        <p>
+            I have a strong academic background and an interest
+            in software development, artificial intelligence
+            and modern web technologies. I enjoy learning
+            programming languages, exploring new technologies
+            and developing practical projects.
+        </p>
+
+        <p>
+            I believe that continuous learning, discipline,
+            teamwork and adaptability are essential for
+            professional growth. I aim to improve my technical
+            knowledge and become a skilled software developer
+            capable of creating useful technology solutions.
+        </p>
+    </section>
+
+    <section class="doc-section">
+        <p class="eyebrow">03 / ACADEMIC RECORD</p>
         <h2>Educational Information</h2>
 
-        <table>
-            <tr>
-                <th>Sl. No.</th>
-                <th>Qualification</th>
-                <th>School / College</th>
-                <th>Board / University</th>
-                <th>Year</th>
-                <th>Marks</th>
-            </tr>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sl. No.</th>
+                        <th>Qualification</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                        <th>Percentage</th>
+                    </tr>
+                </thead>
 
-            <tr>
-                <td>1</td>
-                <td>SSLC</td>
-                <td>[Existing school]</td>
-                <td>[Existing board]</td>
-                <td>[Year]</td>
-                <td>[Percentage]</td>
-            </tr>
+                <tbody>
+                    <tr>
+                        <td>01</td>
+                        <td><strong>B.E. CSE</strong></td>
+                        <td>
+                            Bangalore Institute of Technology,
+                            Bengaluru
+                        </td>
+                        <td>Currently Pursuing</td>
+                        <td>3rd Year</td>
+                    </tr>
 
-            <tr>
-                <td>2</td>
-                <td>PUC</td>
-                <td>[Existing college]</td>
-                <td>[Existing board]</td>
-                <td>[Year]</td>
-                <td>[Percentage]</td>
-            </tr>
+                    <tr>
+                        <td>02</td>
+                        <td><strong>PUC / 12th</strong></td>
+                        <td>Vidya Mandir PU College</td>
+                        <td>2024</td>
+                        <td><strong>95.6%</strong></td>
+                    </tr>
 
-            <tr>
-                <td>3</td>
-                <td>BE / Degree</td>
-                <td>[Existing college]</td>
-                <td>[Existing university]</td>
-                <td>[Year]</td>
-                <td>[CGPA]</td>
-            </tr>
-        </table>
+                    <tr>
+                        <td>03</td>
+                        <td><strong>SSLC / 10th</strong></td>
+                        <td>Sri Anupama Vidya Mandir</td>
+                        <td>2022</td>
+                        <td><strong>98.4%</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
 
+    <section class="doc-section">
+        <p class="eyebrow">04 / TECHNICAL KNOWLEDGE</p>
         <h2>Technical Skills</h2>
 
-        <ul>
-            <li>Basic Computer Knowledge</li>
-            <li>HTML and CSS</li>
-            <li>JavaScript</li>
-            <li>[Other existing skills]</li>
-        </ul>
+        <div class="skill-grid">
+            <div class="skill-item">
+                <span>Programming Languages</span>
+                <strong>C, C++, Python, Java</strong>
+            </div>
 
-        <h2>Personal Strengths</h2>
+            <div class="skill-item">
+                <span>Web Technologies</span>
+                <strong>HTML, CSS, JavaScript</strong>
+            </div>
 
-        <ul>
-            <li>Positive attitude</li>
-            <li>Hardworking</li>
-            <li>Self-confidence</li>
-            <li>Willingness to learn</li>
-            <li>Time management</li>
-        </ul>
+            <div class="skill-item">
+                <span>Database</span>
+                <strong>SQL</strong>
+            </div>
 
-        <h2>Hobbies</h2>
+            <div class="skill-item">
+                <span>Development Tools</span>
+                <strong>Git and GitHub</strong>
+            </div>
+        </div>
+    </section>
 
-        <ul>
-            <li>Listening to music</li>
-            <li>Reading</li>
-            <li>Playing games</li>
-            <li>Learning new things</li>
-        </ul>
+    <section class="doc-section">
+        <p class="eyebrow">05 / PROJECTS</p>
+        <h2>Academic & Personal Projects</h2>
 
+        <div class="project-entry">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                Created a personal website to present my
+                professional profile, educational details,
+                technical skills and projects.
+            </p>
+        </div>
+
+        <div class="project-entry">
+            <h3>AI Research Paper Analyzer</h3>
+            <p>
+                An artificial intelligence-based project
+                focused on analyzing research papers and
+                helping users understand their important
+                information and findings.
+            </p>
+        </div>
+    </section>
+
+    <section class="doc-section two-column">
+        <div>
+            <p class="eyebrow">06 / COMMUNICATION</p>
+            <h2>Languages Known</h2>
+
+            <div class="pills">
+                <span>English</span>
+                <span>Kannada</span>
+                <span>Hindi</span>
+            </div>
+        </div>
+
+        <div>
+            <p class="eyebrow">07 / PERSONAL INTERESTS</p>
+            <h2>Hobbies & Interests</h2>
+
+            <div class="pills">
+                <span>Technology</span>
+                <span>Artificial Intelligence</span>
+                <span>Software Development</span>
+                <span>Learning New Skills</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="doc-section">
+        <p class="eyebrow">08 / PERSONAL QUALITIES</p>
+        <h2>Strengths</h2>
+
+        <div class="pills">
+            <span>Quick Learner</span>
+            <span>Teamwork</span>
+            <span>Adaptability</span>
+            <span>Problem-solving</span>
+        </div>
+    </section>
+
+    <section class="doc-section">
+        <p class="eyebrow">09 / DECLARATION</p>
         <h2>Declaration</h2>
 
         <p>
-            I hereby declare that the information given
-            above is true and correct to the best of my
-            knowledge and belief.
+            I hereby declare that the information provided
+            in this bio-data is true and correct to the best
+            of my knowledge and belief.
         </p>
 
-        <p><b>Place:</b> [Existing place]</p>
-        <p><b>Date:</b> ____________</p>
+        <div class="declaration">
+            <div>
+                <p>Place: Karnataka, India</p>
+                <p>Date: ________________</p>
+            </div>
 
-        <p style="text-align:right;">
-            <b>Signature</b><br>
-            Ajay R
-        </p>
+            <div class="signature">
+                <p>Signature</p>
+                <h3>Ajay R</h3>
+            </div>
+        </div>
+    </section>
 
+</main>
+
+<footer>
+    <div class="container footer-content">
+        <span>© <span class="year"></span> Ajay R.</span>
+        <span>Bio-data</span>
     </div>
+</footer>
 
-    <footer>
-        <p>Copyright &copy; 2026 Ajay R</p>
-    </footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
 
 </body>
 </html>
