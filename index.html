@@ -4,67 +4,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ajay R - My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Ajay R | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Welcome to My Portfolio</h1>
-        <p>Personal Website of Ajay R</p>
-    </header>
+<header class="header">
+    <div class="nav-container">
+        <a href="index.html" class="logo">AJAY<span>.</span></a>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="resume.html">Resume</a>
-        <a href="biodata.html">Bio-Data</a>
-    </nav>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
 
-    <div class="container">
-
-        <h2>Hello, I am Ajay R</h2>
-
-        <p>
-            Welcome to my personal portfolio website.
-            I am interested in learning about computers,
-            technology and programming.
-        </p>
-
-        <p>
-            I am always ready to learn new things and
-            improve my knowledge. I created this website
-            to share my personal information, education
-            and skills.
-        </p>
-
-        <h2>About My Website</h2>
-
-        <p>
-            This website contains my personal details,
-            educational qualifications and resume.
-            It is developed using HTML, CSS and JavaScript.
-        </p>
-
-        <h2>My Interests</h2>
-
-        <ul>
-            <li>Learning computer programming</li>
-            <li>Web development</li>
-            <li>Learning new technologies</li>
-            <li>Improving technical knowledge</li>
-        </ul>
-
-        <button onclick="showMessage()">Click Here</button>
-
-        <p id="message"></p>
-
+        <nav class="navbar">
+            <a class="active" href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+        </nav>
     </div>
+</header>
 
-    <footer>
-        <p>Copyright &copy; 2026 Ajay R</p>
-    </footer>
+<main>
+    <section class="hero container">
+        <p class="eyebrow">BE COMPUTER SCIENCE ENGINEERING STUDENT</p>
 
-    <script src="script.js"></script>
+        <h1>Hello, I'm <span>Ajay R.</span></h1>
+
+        <p class="hero-description">
+            I am a third-year Computer Science Engineering student
+            at Bangalore Institute of Technology, Bengaluru.
+            I am passionate about software development, artificial
+            intelligence and modern web technologies.
+        </p>
+
+        <p class="hero-description">
+            I enjoy learning new technologies, solving problems
+            and developing practical projects. My goal is to become
+            a skilled software developer and contribute to
+            innovative technology solutions.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="resume.html" class="btn btn-dark">View Resume ↗</a>
+            <a href="biodata.html" class="btn btn-light">View Bio-data ↗</a>
+        </div>
+    </section>
+
+    <section class="container overview">
+        <p class="eyebrow">ABOUT THIS WEBSITE</p>
+        <h2>Profile at a glance</h2>
+
+        <div class="overview-grid">
+
+            <article class="overview-card">
+                <span class="number">01</span>
+                <h3>Resume</h3>
+                <p>
+                    Explore my educational qualifications,
+                    technical skills, projects and career objective.
+                </p>
+                <a href="resume.html">Explore Resume →</a>
+            </article>
+
+            <article class="overview-card">
+                <span class="number">02</span>
+                <h3>Bio-data</h3>
+                <p>
+                    Learn about my personal information,
+                    academic background, interests and strengths.
+                </p>
+                <a href="biodata.html">Explore Bio-data →</a>
+            </article>
+
+            <article class="overview-card">
+                <span class="number">03</span>
+                <h3>Technical Skills</h3>
+                <p>
+                    My programming languages, web development
+                    technologies and development tools.
+                </p>
+                <a href="resume.html#skills">Explore Skills →</a>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="container intro">
+        <div>
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+            <h2>Learning today.<br>Building for tomorrow.</h2>
+        </div>
+
+        <p>
+            I believe in continuous learning, teamwork and
+            practical problem-solving. I am interested in
+            exploring artificial intelligence and software
+            development to build useful solutions for real-world
+            challenges.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <div class="container footer-content">
+        <span>© <span class="year"></span> Ajay R.</span>
+        <span>Personal Portfolio Website</span>
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
 
 </body>
 </html>
