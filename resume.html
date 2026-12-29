@@ -4,110 +4,230 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume - Ajay R</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Resume | Ajay R</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>My Resume</h1>
-        <p>Ajay R</p>
-    </header>
+<header class="header">
+    <div class="nav-container">
+        <a href="index.html" class="logo">AJAY<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a class="active" href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+        </nav>
+    </div>
+</header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="resume.html">Resume</a>
-        <a href="biodata.html">Bio-Data</a>
-    </nav>
+<main class="container document">
 
-    <div class="container">
+    <div class="page-heading">
+        <div>
+            <p class="eyebrow">ACADEMIC & PROFESSIONAL PROFILE</p>
+            <h1>My <span>Resume.</span></h1>
+            <p class="muted">
+                My education, technical knowledge and projects.
+            </p>
+        </div>
 
-        <h2>Ajay R</h2>
+        <button class="btn btn-dark" onclick="window.print()">
+            Print / Save PDF ↗
+        </button>
+    </div>
 
-        <p><b>Email:</b> [Existing email]</p>
-        <p><b>Phone:</b> [Existing phone number]</p>
-        <p><b>Address:</b> [Existing address]</p>
-
+    <section class="doc-section">
+        <p class="eyebrow">01 / PROFILE</p>
         <h2>Career Objective</h2>
 
         <p>
-            To obtain a good opportunity where I can use
-            my knowledge and skills. I want to learn new
-            technologies and improve my abilities.
+            To become a skilled software developer and build
+            practical technology solutions. I aim to strengthen
+            my programming fundamentals, gain practical experience
+            and contribute to innovative projects that solve
+            real-world problems using technology.
         </p>
+    </section>
 
-        <h2>Educational Qualification</h2>
+    <section class="doc-section">
+        <p class="eyebrow">02 / EDUCATION</p>
+        <h2>Educational Qualifications</h2>
 
-        <table>
-            <tr>
-                <th>Qualification</th>
-                <th>Institution</th>
-                <th>Year</th>
-                <th>Percentage / CGPA</th>
-            </tr>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Qualification</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                        <th>Result</th>
+                    </tr>
+                </thead>
 
-            <tr>
-                <td>SSLC</td>
-                <td>[Existing school]</td>
-                <td>[Year]</td>
-                <td>[Marks]</td>
-            </tr>
+                <tbody>
+                    <tr>
+                        <td><strong>B.E. CSE</strong></td>
+                        <td>Bangalore Institute of Technology, Bengaluru</td>
+                        <td>Currently Pursuing</td>
+                        <td>3rd Year</td>
+                    </tr>
 
-            <tr>
-                <td>PUC</td>
-                <td>[Existing college]</td>
-                <td>[Year]</td>
-                <td>[Marks]</td>
-            </tr>
+                    <tr>
+                        <td><strong>PUC / 12th</strong></td>
+                        <td>Vidya Mandir PU College</td>
+                        <td>2024</td>
+                        <td>95.6%</td>
+                    </tr>
 
-            <tr>
-                <td>BE / Degree</td>
-                <td>[Existing institution]</td>
-                <td>[Year]</td>
-                <td>[CGPA]</td>
-            </tr>
-        </table>
+                    <tr>
+                        <td><strong>SSLC / 10th</strong></td>
+                        <td>Sri Anupama Vidya Mandir</td>
+                        <td>2022</td>
+                        <td>98.4%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
 
+    <section class="doc-section" id="skills">
+        <p class="eyebrow">03 / TECHNICAL TOOLKIT</p>
         <h2>Technical Skills</h2>
 
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>[Other existing skills]</li>
-        </ul>
+        <div class="skill-grid">
+            <div class="skill-item">
+                <span>Programming Languages</span>
+                <strong>C, C++, Python, Java</strong>
+            </div>
 
-        <h2>Strengths</h2>
+            <div class="skill-item">
+                <span>Web Development</span>
+                <strong>HTML, CSS, JavaScript</strong>
+            </div>
 
-        <ul>
-            <li>Hardworking</li>
-            <li>Self-motivated</li>
-            <li>Quick learner</li>
-            <li>Teamwork</li>
-        </ul>
+            <div class="skill-item">
+                <span>Database</span>
+                <strong>SQL</strong>
+            </div>
 
+            <div class="skill-item">
+                <span>Version Control</span>
+                <strong>Git and GitHub</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="doc-section">
+        <p class="eyebrow">04 / SELECTED WORK</p>
         <h2>Projects</h2>
 
-        <p><b>[Existing project name]</b></p>
-        <p>[Existing project description]</p>
+        <div class="project-entry">
+            <h3>Personal Portfolio Website</h3>
+            <span class="tag">Web Development</span>
 
-        <h2>Declaration</h2>
+            <p>
+                Developed a personal portfolio website to showcase
+                my profile, educational qualifications, technical
+                skills and projects.
+            </p>
+
+            <p class="project-meta">
+                Technologies: HTML, CSS, JavaScript
+            </p>
+
+            <a href="https://github.com/AjayR-19/my-portfolio"
+               target="_blank" rel="noopener">
+                View GitHub Repository ↗
+            </a>
+        </div>
+
+        <div class="project-entry">
+            <h3>AI Research Paper Analyzer</h3>
+            <span class="tag">Artificial Intelligence</span>
+
+            <p>
+                An AI-based project focused on analyzing research
+                papers and helping users understand important
+                information, concepts and findings.
+            </p>
+
+            <p class="project-meta">
+                Technologies: To be updated
+            </p>
+        </div>
+    </section>
+
+    <section class="doc-section">
+        <p class="eyebrow">05 / PERSONAL QUALITIES</p>
+        <h2>Strengths</h2>
+
+        <div class="pills">
+            <span>Quick Learner</span>
+            <span>Teamwork</span>
+            <span>Adaptability</span>
+            <span>Problem-solving</span>
+        </div>
+    </section>
+
+    <section class="doc-section">
+        <p class="eyebrow">06 / INTERESTS</p>
+        <h2>Areas of Interest</h2>
+
+        <div class="pills">
+            <span>Software Development</span>
+            <span>Artificial Intelligence</span>
+            <span>Web Technologies</span>
+            <span>Programming</span>
+            <span>Learning New Skills</span>
+        </div>
+    </section>
+
+    <section class="doc-section">
+        <p class="eyebrow">07 / ADDITIONAL INFORMATION</p>
+        <h2>Certifications & Experience</h2>
 
         <p>
-            I hereby declare that all the information
-            provided above is true to the best of my knowledge.
+            Certification and internship information can be
+            updated as I complete professional courses and
+            gain practical industry experience.
         </p>
+    </section>
 
-        <p><b>Place:</b> [Existing place]</p>
-        <p><b>Date:</b> ____________</p>
+    <section class="doc-section contact-section">
+        <div>
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>Contact</h2>
+            <p>Feel free to connect with me.</p>
+        </div>
 
-        <p style="text-align:right;"><b>Ajay R</b></p>
+        <div class="contact-links">
+            <a href="mailto:ajay19ramesh@gmail.com">
+                ajay19ramesh@gmail.com
+            </a>
 
+            <a href="tel:+917204646746">
+                +91 72046 46746
+            </a>
+
+            <a href="https://github.com/AjayR-19/my-portfolio"
+               target="_blank" rel="noopener">
+                GitHub Profile ↗
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container footer-content">
+        <span>© <span class="year"></span> Ajay R.</span>
+        <span>Resume</span>
     </div>
+</footer>
 
-    <footer>
-        <p>Copyright &copy; 2026 Ajay R</p>
-    </footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
 
 </body>
 </html>
